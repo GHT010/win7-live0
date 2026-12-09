@@ -16,7 +16,7 @@ jobs:
 
       - name: Unzip project
         run: |
-          unzip -q win7-live.zip
+          unzip -q "win7-live (1).zip
           cd win7-live
           chmod +x build.sh auto/* config/hooks/live/* config/includes.chroot/usr/local/bin/*
 
